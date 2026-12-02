@@ -1,0 +1,72 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08204a"><title>Smart Scan - डॉक्यूमेंट स्कैन PDF | Shivam Digital Seva</title><link rel="icon" type="image/jpeg" href="logo_optimized.jpg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap"><style>*{box-sizing:border-box}
+:root{--bg:#06152e;--panel:#0b2145;--line:#2365b2;--mute:#b8c8e4;--saf:#ff9d3d;--blue:#2585ff;--field:#071a39}
+body{margin:0;background:var(--bg);color:#fff;font:16px/1.6 "Noto Sans Devanagari",system-ui,Arial,sans-serif}
+header.top{text-align:center;padding:20px 14px;background:#071a35;border-bottom:2px solid #e6740d}
+.logo{width:64px;height:64px;border-radius:50%;background:#fff;padding:3px;object-fit:contain}
+header.top h1{font:bold 26px Georgia,serif;margin:6px 0 0}
+header.top h1 span{color:var(--blue)}
+header.top p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.wrap{max-width:1000px;margin:auto;padding:16px 14px 40px}
+.back{display:inline-block;background:#172b4c;border:1px solid #2c5e9e;padding:9px 14px;border-radius:10px;color:#fff;text-decoration:none;margin-bottom:14px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+.panel h2{margin:0 0 6px;font-size:20px}
+label{display:block;margin:12px 0 4px;font-size:14px;color:#dbe6f7}
+input,select,textarea{width:100%;padding:11px;border:1px solid #4382c8;border-radius:8px;background:var(--field);color:#fff;font:inherit}
+textarea{min-height:76px;resize:vertical}
+input[type=color]{padding:3px;height:42px}
+input[type=range]{padding:0;accent-color:var(--saf)}
+input[type=checkbox]{width:auto;margin-right:6px}
+:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+button,.btn{display:inline-block;border:0;border-radius:10px;background:var(--saf);color:#17243b;padding:11px 16px;font:inherit;font-weight:bold;margin:12px 8px 0 0;cursor:pointer;text-decoration:none}
+button.alt,.btn.alt{background:#172b4c;color:#fff;border:1px solid #2c5e9e}
+button:disabled{opacity:.5;cursor:not-allowed}
+.hint{font-size:13px;color:var(--mute);margin:8px 0 0}
+.info h2{font-size:19px}.info ol{padding-left:22px;margin:6px 0}.info li{margin:4px 0}
+details{border-top:1px solid #1d4a86;padding:9px 0}summary{cursor:pointer;font-weight:bold}
+details p{margin:6px 0 0;color:var(--mute)}
+footer.bot{text-align:center;background:#040b18;border-top:1px solid #243c72;padding:20px 12px;color:#cbd7ec;font-size:14px}
+footer.bot a{color:#75b4ff}
+@media(max-width:650px){.row{grid-template-columns:1fr}}
+@media print{.noprint{display:none!important}body{background:#fff}.wrap{padding:0;max-width:none}}
+.out{background:#071a39;border:1px solid #234f8c;border-radius:10px;padding:14px;margin-top:14px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 14px}.kv span:nth-child(even){font-weight:bold;color:var(--saf);text-align:right}
+.big{font-size:26px;font-weight:bold;color:var(--saf);margin:0}
+.st{font-size:13px;min-height:20px;margin-top:8px;color:#b8d7ff}.st.err{color:#ffb1a6}
+.res{background:#fff;color:#111;border-radius:8px;padding:16px;margin-top:14px;font-size:15px}
+table.t{width:100%;border-collapse:collapse;font-size:14px}table.t th,table.t td{border:1px solid #2a5a9c;padding:5px}table.t input{padding:7px;min-width:56px}
+canvas,.out img{max-width:100%;height:auto}
+@media print{.res{margin:0;padding:15mm;font-size:13pt}}
+.sw{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.sw button{width:38px;height:38px;border-radius:50%;margin:0;padding:0;border:2px solid #4382c8}.sw button.on{outline:3px solid var(--saf)}
+.chk{display:flex;align-items:center;gap:6px;margin:10px 0 0}.rng{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+</style><style>.job{display:flex;gap:10px;align-items:center;background:#071a39;border:1px solid #234f8c;border-radius:12px;padding:10px;margin-top:10px}.job img,.job .av{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#17345f;flex:none}.job .in{flex:1;min-width:0}.job b,.job small{display:block;overflow:hidden;text-overflow:ellipsis}.job small{color:var(--mute)}.pill{border:0;border-radius:99px;padding:7px 12px;margin:0;font-size:13px}.s0{background:#c9d3e6}.s1{background:#ff8a5c}.s2{background:#3fe0b0}.pg{display:flex;gap:8px;flex-wrap:wrap}.pg img{height:90px;border:2px solid #4382c8;border-radius:6px}</style><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script></head><body><header class="top noprint"><img class="logo" src="logo_optimized.jpg" alt="Shivam Digital Seva" onerror="this.style.display='none'"><h1>Shivam Digital <span>Seva</span></h1><p>Smart Scan — डॉक्यूमेंट स्कैनर</p></header><main class="wrap"><a class="back noprint" href="index.html">← मुख्य वेबसाइट</a><section class="panel"><h2>📑 स्मार्ट स्कैन</h2>
+<label for="f">डॉक्यूमेंट की फोटो लें या चुनें</label><input id="f" type="file" accept="image/*" capture="environment">
+<div id="ed" hidden><canvas id="cv"></canvas>
+<h2 style="font-size:17px;margin-top:14px">✂️ किनारे काटें</h2>
+<div class="row"><div><label for="l">बायाँ</label><input id="l" type="range" min="0" max="45" value="0"></div><div><label for="r">दायाँ</label><input id="r" type="range" min="0" max="45" value="0"></div><div><label for="t">ऊपर</label><input id="t" type="range" min="0" max="45" value="0"></div><div><label for="b">नीचे</label><input id="b" type="range" min="0" max="45" value="0"></div></div>
+<label for="md">फ़िल्टर</label><select id="md"><option value="o">मूल रंग</option><option value="c" selected>साफ़ (दस्तावेज़)</option><option value="g">ब्लैक एंड व्हाइट</option></select>
+<button class="alt" id="rot">⟳ घुमाएँ</button><button id="addp">➕ यह पेज जोड़ें</button></div>
+<div class="st" id="st" aria-live="polite"></div></section>
+<section class="panel" id="pn" hidden><h2 style="font-size:17px">जोड़े हुए पेज (<span id="cnt">0</span>)</h2><div class="pg" id="pg"></div>
+<button id="pdf">⬇️ PDF बनाएँ</button><button class="alt" id="jpg">⬇️ आख़िरी पेज JPG</button><button class="alt" id="clr">सब हटाएँ</button></section>
+<section class="panel info"><h2>कैसे इस्तेमाल करें</h2><ol><li>डॉक्यूमेंट को सपाट रखकर रोशनी में फोटो लें।</li><li>स्लाइडर से बाहर का हिस्सा काटें और फ़िल्टर चुनें।</li><li>“पेज जोड़ें” दबाएँ। कई पेज हों तो यही दोहराएँ, फिर PDF बनाएँ।</li></ol><p class="hint">यह किनारों को अपने-आप नहीं पकड़ता, आप स्लाइडर से काटते हैं। सारा काम आपके ब्राउज़र में होता है।</p></section></main><footer class="bot noprint"><strong>Shivam Digital Seva</strong><br>आपकी सुविधा, हमारा प्रयास<br><a href="index.html">मुख्य वेबसाइट</a><br><nav style="margin-top:8px"><a href="about.html">हमारे बारे में</a> · <a href="contact.html">संपर्क</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="terms.html">Terms</a></nav></footer><script>const $=i=>document.getElementById(i);let IMG=null,rot=0,pages=[];
+const st=(m,e)=>{$('st').textContent=m;$('st').className='st'+(e?' err':'')};
+async function load(f){for(const o of [undefined,{resizeWidth:2400,resizeQuality:'high'}]){try{return await createImageBitmap(f,o)}catch(e){}}
+ return await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no();i.src=URL.createObjectURL(f)})}
+function render(){const w0=IMG.naturalWidth||IMG.width,h0=IMG.naturalHeight||IMG.height,sc=Math.min(1,2000/Math.max(w0,h0));
+ const sx=w0*$('l').value/100,ex=w0*(1-$('r').value/100),sy=h0*$('t').value/100,ey=h0*(1-$('b').value/100),cw=Math.max(20,ex-sx),ch=Math.max(20,ey-sy);
+ const sw=rot%2?ch:cw,sh=rot%2?cw:ch,cv=$('cv');cv.width=Math.round(sw*sc);cv.height=Math.round(sh*sc);const x=cv.getContext('2d');x.save();x.translate(cv.width/2,cv.height/2);x.rotate(rot*Math.PI/2);x.scale(sc,sc);x.drawImage(IMG,sx,sy,cw,ch,-cw/2,-ch/2,cw,ch);x.restore();
+ const m=$('md').value;if(m==='o')return;const d=x.getImageData(0,0,cv.width,cv.height),p=d.data;
+ for(let i=0;i<p.length;i+=4){const y=.3*p[i]+.59*p[i+1]+.11*p[i+2];if(m==='g'){const v=y>150?255:y<90?0:(y-90)*255/60;p[i]=p[i+1]=p[i+2]=v}else{for(let k=0;k<3;k++){const v=(p[i+k]-110)*1.45+30+25;p[i+k]=v<0?0:v>255?255:v}}}
+ x.putImageData(d,0,0)}
+$('f').onchange=async()=>{const f=$('f').files[0];if(!f)return;try{IMG=await load(f);rot=0;['l','r','t','b'].forEach(i=>$(i).value=0);$('ed').hidden=false;render();st('')}catch(e){st('फोटो नहीं खुली। JPG या PNG चुनें।',1)}};
+['l','r','t','b','md'].forEach(i=>$(i).oninput=()=>IMG&&render());
+$('rot').onclick=()=>{rot=(rot+1)%4;render()};
+$('addp').onclick=()=>{pages.push($('cv').toDataURL('image/jpeg',.85));draw();st('पेज जुड़ गया। अगला फोटो चुनें या PDF बनाएँ।')};
+function draw(){$('pn').hidden=!pages.length;$('cnt').textContent=pages.length;$('pg').innerHTML=pages.map(u=>'<img src="'+u+'" alt="पेज">').join('')}
+const dl=(u,n)=>{const a=document.createElement('a');a.href=u;a.download=n;a.click()};
+$('jpg').onclick=()=>pages.length&&dl(pages[pages.length-1],'scan.jpg');
+$('clr').onclick=()=>{pages=[];draw()};
+$('pdf').onclick=async()=>{if(!window.PDFLib)return st('PDF लाइब्रेरी लोड नहीं हुई, इंटरनेट जाँचें।',1);
+ try{const doc=await PDFLib.PDFDocument.create();for(const u of pages){const im=await doc.embedJpg(await (await fetch(u)).arrayBuffer()),W=595,H=842,s=Math.min((W-30)/im.width,(H-30)/im.height),w=im.width*s,h=im.height*s,pg=doc.addPage([W,H]);pg.drawImage(im,{x:(W-w)/2,y:(H-h)/2,width:w,height:h})}
+  const b=await doc.save(),u=URL.createObjectURL(new Blob([b],{type:'application/pdf'}));dl(u,'scan.pdf');st('PDF तैयार!')}catch(e){st('PDF नहीं बन सकी।',1)}};</script></body></html>

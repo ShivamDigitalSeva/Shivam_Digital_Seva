@@ -1,0 +1,102 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08204a"><title>Image Tools - PVC Card, Crop, PNG JPG, Compress, Form Photo | Shivam Digital Seva</title><link rel="icon" type="image/jpeg" href="logo_optimized.jpg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap"><style>*{box-sizing:border-box}
+:root{--bg:#06152e;--panel:#0b2145;--line:#2365b2;--mute:#b8c8e4;--saf:#ff9d3d;--blue:#2585ff;--field:#071a39}
+body{margin:0;background:var(--bg);color:#fff;font:16px/1.6 "Noto Sans Devanagari",system-ui,Arial,sans-serif}
+header.top{text-align:center;padding:20px 14px;background:#071a35;border-bottom:2px solid #e6740d}
+.logo{width:64px;height:64px;border-radius:50%;background:#fff;padding:3px;object-fit:contain}
+header.top h1{font:bold 26px Georgia,serif;margin:6px 0 0}
+header.top h1 span{color:var(--blue)}
+header.top p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.wrap{max-width:1000px;margin:auto;padding:16px 14px 40px}
+.back{display:inline-block;background:#172b4c;border:1px solid #2c5e9e;padding:9px 14px;border-radius:10px;color:#fff;text-decoration:none;margin-bottom:14px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+.panel h2{margin:0 0 6px;font-size:20px}
+label{display:block;margin:12px 0 4px;font-size:14px;color:#dbe6f7}
+input,select,textarea{width:100%;padding:11px;border:1px solid #4382c8;border-radius:8px;background:var(--field);color:#fff;font:inherit}
+textarea{min-height:76px;resize:vertical}
+input[type=color]{padding:3px;height:42px}
+input[type=range]{padding:0;accent-color:var(--saf)}
+input[type=checkbox]{width:auto;margin-right:6px}
+:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+button,.btn{display:inline-block;border:0;border-radius:10px;background:var(--saf);color:#17243b;padding:11px 16px;font:inherit;font-weight:bold;margin:12px 8px 0 0;cursor:pointer;text-decoration:none}
+button.alt,.btn.alt{background:#172b4c;color:#fff;border:1px solid #2c5e9e}
+button:disabled{opacity:.5;cursor:not-allowed}
+.hint{font-size:13px;color:var(--mute);margin:8px 0 0}
+.info h2{font-size:19px}.info ol{padding-left:22px;margin:6px 0}.info li{margin:4px 0}
+details{border-top:1px solid #1d4a86;padding:9px 0}summary{cursor:pointer;font-weight:bold}
+details p{margin:6px 0 0;color:var(--mute)}
+footer.bot{text-align:center;background:#040b18;border-top:1px solid #243c72;padding:20px 12px;color:#cbd7ec;font-size:14px}
+footer.bot a{color:#75b4ff}
+@media(max-width:650px){.row{grid-template-columns:1fr}}
+@media print{.noprint{display:none!important}body{background:#fff}.wrap{padding:0;max-width:none}}
+.out{background:#071a39;border:1px solid #234f8c;border-radius:10px;padding:14px;margin-top:14px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 14px}.kv span:nth-child(even){font-weight:bold;color:var(--saf);text-align:right}
+.big{font-size:26px;font-weight:bold;color:var(--saf);margin:0}
+.st{font-size:13px;min-height:20px;margin-top:8px;color:#b8d7ff}.st.err{color:#ffb1a6}
+.res{background:#fff;color:#111;border-radius:8px;padding:16px;margin-top:14px;font-size:15px}
+table.t{width:100%;border-collapse:collapse;font-size:14px}table.t th,table.t td{border:1px solid #2a5a9c;padding:5px}table.t input{padding:7px;min-width:56px}
+canvas,.out img{max-width:100%;height:auto}
+@media print{.res{margin:0;padding:15mm;font-size:13pt}}
+.sw{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.sw button{width:38px;height:38px;border-radius:50%;margin:0;padding:0;border:2px solid #4382c8}.sw button.on{outline:3px solid var(--saf)}
+.chk{display:flex;align-items:center;gap:6px;margin:10px 0 0}.rng{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+</style><style>.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}.tabs button{margin:0;white-space:nowrap;background:#172b4c;color:#fff;border:1px solid #2c5e9e}.tabs button.on{background:var(--saf);color:#17243b}.res2{margin-top:12px}.res2 img{max-height:260px;border-radius:8px;background:#fff}</style></head><body><header class="top noprint"><img class="logo" src="logo_optimized.jpg" alt="Shivam Digital Seva" onerror="this.style.display='none'"><h1>Shivam Digital <span>Seva</span></h1><p>Image Tools — फोटो और कार्ड टूल्स</p></header><main class="wrap"><a class="back noprint" href="index.html">← मुख्य वेबसाइट</a><div class="tabs noprint" id="tabs"><button data-t="pvc" class="on">💳 PVC कार्ड</button><button data-t="crop">📄 डॉक्यूमेंट क्रॉप</button><button data-t="conv">🔁 PNG ↔ JPG</button><button data-t="cmp">🗜️ इमेज कंप्रेसर</button><button data-t="form">📝 फॉर्म फोटो+सिग्नेचर</button></div>
+<section class="panel" id="t_pvc"><h2>💳 PVC कार्ड प्रिंट (85.6×54 mm)</h2>
+<label for="pf">कार्ड का फ्रंट (फोटो/स्कैन)</label><input id="pf" type="file" accept="image/*"><label for="pb">कार्ड का बैक (वैकल्पिक)</label><input id="pb" type="file" accept="image/*">
+<label for="pm">फोटो कैसे बैठे</label><select id="pm"><option value="contain">पूरी फोटो (सफ़ेद किनारे)</option><option value="cover">किनारे काटकर भरें</option></select>
+<button id="pgo">A4 शीट बनाएँ</button><div class="st" id="pst" aria-live="polite"></div>
+<div class="out" id="pout" hidden><canvas id="pcv"></canvas><button id="pdl">⬇️ JPG</button><button class="alt" id="ppr">🖨️ प्रिंट</button></div><p class="hint">प्रिंट में A4 और Scale 100% रखें। फ्रंट ऊपर और बैक नीचे आएगा।</p></section>
+<section class="panel" id="t_crop" hidden><h2>📄 डॉक्यूमेंट क्रॉप</h2><label for="cf">डॉक्यूमेंट की फोटो</label><input id="cf" type="file" accept="image/*">
+<div id="ced" hidden><canvas id="ccv"></canvas><div class="row"><div><label>बायाँ</label><input id="cl" type="range" min="0" max="45" value="0"></div><div><label>दायाँ</label><input id="cr" type="range" min="0" max="45" value="0"></div><div><label>ऊपर</label><input id="ct" type="range" min="0" max="45" value="0"></div><div><label>नीचे</label><input id="cb" type="range" min="0" max="45" value="0"></div></div>
+<button class="alt" id="cauto">✨ खाली किनारे अपने-आप हटाएँ</button><button id="cdl">⬇️ JPG डाउनलोड</button></div><div class="st" id="cst"></div></section>
+<section class="panel" id="t_conv" hidden><h2>🔁 PNG ↔ JPG</h2><label for="vf">फोटो चुनें (PNG या JPG)</label><input id="vf" type="file" accept="image/*">
+<div class="row"><div><label for="vt">बदलकर बनाएँ</label><select id="vt"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option></select></div><div><label for="vq">JPG क्वालिटी</label><input id="vq" type="range" min="40" max="100" value="92"></div></div>
+<button id="vgo">बदलें</button><div class="st" id="vst"></div><div class="res2" id="vres"></div></section>
+<section class="panel" id="t_cmp" hidden><h2>🗜️ इमेज कंप्रेसर</h2><label for="kf">फोटो चुनें</label><input id="kf" type="file" accept="image/*">
+<label for="kkb">अधिकतम साइज़ (KB)</label><input id="kkb" type="number" inputmode="numeric" value="100"><button id="kgo">छोटी करें</button><div class="st" id="kst"></div><div class="res2" id="kres"></div></section>
+<section class="panel" id="t_form" hidden><h2>📝 फॉर्म फोटो और सिग्नेचर रेडी</h2><p class="hint">फॉर्म की वेबसाइट पर लिखा px और KB भरें। दोनों एक साथ तैयार होंगे।</p>
+<label for="mf">फोटो</label><input id="mf" type="file" accept="image/*"><div class="row"><div><label>चौड़ाई px</label><input id="mw" type="number" value="200"></div><div><label>ऊँचाई px</label><input id="mh" type="number" value="230"></div><div><label>अधिकतम KB</label><input id="mk" type="number" value="50"></div></div>
+<label for="sf">सिग्नेचर</label><input id="sf" type="file" accept="image/*"><div class="row"><div><label>चौड़ाई px</label><input id="sw" type="number" value="140"></div><div><label>ऊँचाई px</label><input id="sh" type="number" value="60"></div><div><label>अधिकतम KB</label><input id="sk" type="number" value="20"></div></div>
+<label for="fm">बैठने का तरीका</label><select id="fm"><option value="cover">किनारे काटकर भरें</option><option value="contain">पूरी फोटो (सफ़ेद किनारे)</option></select>
+<button id="fgo">दोनों तैयार करें</button><div class="st" id="fst"></div><div class="res2" id="fres"></div></section></main><footer class="bot noprint"><strong>Shivam Digital Seva</strong><br>आपकी सुविधा, हमारा प्रयास<br><a href="index.html">मुख्य वेबसाइट</a><br><nav style="margin-top:8px"><a href="about.html">हमारे बारे में</a> · <a href="contact.html">संपर्क</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="terms.html">Terms</a></nav></footer><script>const $=i=>document.getElementById(i);
+const dl=(u,n)=>{const a=document.createElement('a');a.href=u;a.download=n;a.click()};
+const msg=(i,m,e)=>{$(i).textContent=m;$(i).className='st'+(e?' err':'')};
+async function load(f){for(const o of [undefined,{resizeWidth:2400,resizeQuality:'high'}]){try{return await createImageBitmap(f,o)}catch(e){}}
+ return await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(Error('यह फोटो फॉर्मेट समर्थित नहीं'));i.src=URL.createObjectURL(f)})}
+const dim=b=>[b.naturalWidth||b.width,b.naturalHeight||b.height];
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.className=x===b?'on':'');['pvc','crop','conv','cmp','form'].forEach(k=>$('t_'+k).hidden=k!==b.dataset.t)});
+const blob=(c,t,q)=>new Promise(r=>c.toBlob(r,t,q));
+async function fit(b,W,H,kb,mode){const[bw,bh]=dim(b),free=!W;if(free){W=bw;H=bh}let sc=1,last=null;
+ for(let t=0;t<9;t++){const w=Math.round(W*sc),h=Math.round(H*sc),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);
+  const s=(mode==='contain'?Math.min:Math.max)(w/bw,h/bh);x.drawImage(b,(w-bw*s)/2,(h-bh*s)/2,bw*s,bh*s);
+  let lo=.05,hi=.95,best=null;for(let i=0;i<7;i++){const q=(lo+hi)/2,bl=await blob(c,'image/jpeg',q);last=bl;if(!kb||bl.size<=kb*1024){best=bl;lo=q}else hi=q}
+  if(best)return{b:best,ok:true,w,h};if(!free)break;sc*=.85}
+ return{b:last,ok:false,w:W,h:H}}
+const kbs=b=>(b.size/1024).toFixed(1)+' KB';
+function card(r,name,lab){const u=URL.createObjectURL(r.b);return '<div class="out"><b>'+lab+'</b>: '+r.w+'×'+r.h+' px, '+kbs(r.b)+(r.ok?' ✅':' ⚠️ KB सीमा नहीं मिली, px बड़ा या KB ज़्यादा रखें')+'<br><img src="'+u+'" alt=""><br><a class="btn" href="'+u+'" download="'+name+'">⬇️ डाउनलोड</a></div>'}
+/* PVC */
+$('pgo').onclick=async()=>{const f=$('pf').files[0];if(!f)return msg('pst','फ्रंट की फोटो चुनें।',1);
+ try{const k=300/25.4,cw=Math.round(85.6*k),ch=Math.round(54*k),W=Math.round(210*k),H=Math.round(297*k),cv=$('pcv');cv.width=W;cv.height=H;const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,H);
+  const list=[f,$('pb').files[0]].filter(Boolean),gap=Math.round(15*k),y0=Math.round(25*k);
+  for(let i=0;i<list.length;i++){const b=await load(list[i]),[bw,bh]=dim(b),cx=Math.round((W-cw)/2),cy=y0+i*(ch+gap),s=($('pm').value==='cover'?Math.max:Math.min)(cw/bw,ch/bh);
+   x.save();x.beginPath();x.rect(cx,cy,cw,ch);x.clip();x.drawImage(b,cx+(cw-bw*s)/2,cy+(ch-bh*s)/2,bw*s,bh*s);x.restore();x.strokeStyle='#999';x.lineWidth=2;x.strokeRect(cx,cy,cw,ch)}
+  $('pout').hidden=false;msg('pst','तैयार! '+(list.length>1?'फ्रंट और बैक':'सिर्फ़ फ्रंट')+' A4 पर लग गया।')}catch(e){msg('pst','फोटो नहीं खुली ('+(e&&e.message||'')+')।',1)}};
+$('pdl').onclick=()=>dl($('pcv').toDataURL('image/jpeg',.95),'pvc-card-a4.jpg');
+$('ppr').onclick=()=>{const u=$('pcv').toDataURL('image/jpeg',.95),fr=document.createElement('iframe');fr.style.cssText='position:fixed;width:0;height:0;border:0';document.body.appendChild(fr);const d=fr.contentDocument;d.open();d.write('<style>@page{size:A4;margin:0}body{margin:0}img{width:210mm;height:297mm;display:block}</style><img src="'+u+'">');d.close();setTimeout(()=>{fr.contentWindow.print();setTimeout(()=>fr.remove(),60000)},400)};
+/* Crop */
+let CI=null;function crender(){const[w0,h0]=dim(CI),sc=Math.min(1,2000/Math.max(w0,h0)),sx=w0*$('cl').value/100,sy=h0*$('ct').value/100,cw=Math.max(20,w0*(1-$('cr').value/100)-sx),ch=Math.max(20,h0*(1-$('cb').value/100)-sy),cv=$('ccv');cv.width=Math.round(cw*sc);cv.height=Math.round(ch*sc);cv.getContext('2d').drawImage(CI,sx,sy,cw,ch,0,0,cv.width,cv.height)}
+$('cf').onchange=async()=>{const f=$('cf').files[0];if(!f)return;try{CI=await load(f);['cl','cr','ct','cb'].forEach(i=>$(i).value=0);$('ced').hidden=false;crender();msg('cst','')}catch(e){msg('cst','फोटो नहीं खुली।',1)}};
+['cl','cr','ct','cb'].forEach(i=>$(i).oninput=()=>CI&&crender());
+$('cauto').onclick=()=>{const[w0,h0]=dim(CI),s=300/Math.max(w0,h0),w=Math.round(w0*s),h=Math.round(h0*s),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.drawImage(CI,0,0,w,h);const p=x.getImageData(0,0,w,h).data;let a=w,b=h,r=0,d=0;
+ for(let y=0;y<h;y++)for(let xx=0;xx<w;xx++){const i=(y*w+xx)*4;if(.3*p[i]+.59*p[i+1]+.11*p[i+2]<225){if(xx<a)a=xx;if(xx>r)r=xx;if(y<b)b=y;if(y>d)d=y}}
+ if(r<=a||d<=b)return msg('cst','किनारे नहीं मिले, स्लाइडर से काटें।',1);const P=(v,t)=>Math.max(0,Math.min(45,Math.round(v/t*100)));
+ $('cl').value=P(Math.max(0,a-2),w);$('ct').value=P(Math.max(0,b-2),h);$('cr').value=P(Math.max(0,w-r-3),w);$('cb').value=P(Math.max(0,h-d-3),h);crender();msg('cst','किनारे हटा दिए, चाहें तो स्लाइडर से ठीक करें।')};
+$('cdl').onclick=()=>dl($('ccv').toDataURL('image/jpeg',.92),'document-crop.jpg');
+/* Convert */
+$('vgo').onclick=async()=>{const f=$('vf').files[0];if(!f)return msg('vst','पहले फोटो चुनें।',1);try{const b=await load(f),[w,h]=dim(b),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d'),t=$('vt').value;if(t==='image/jpeg'){x.fillStyle='#fff';x.fillRect(0,0,w,h)}x.drawImage(b,0,0);const bl=await blob(c,t,$('vq').value/100),u=URL.createObjectURL(bl),e=t==='image/png'?'png':'jpg';
+ $('vres').innerHTML='<div class="out">'+w+'×'+h+' px, '+kbs(bl)+'<br><img src="'+u+'" alt=""><br><a class="btn" href="'+u+'" download="converted.'+e+'">⬇️ '+e.toUpperCase()+' डाउनलोड</a></div>';msg('vst','तैयार!')}catch(e){msg('vst','फोटो नहीं खुली ('+(e&&e.message||'')+')।',1)}};
+/* Compress */
+$('kgo').onclick=async()=>{const f=$('kf').files[0],kb=+$('kkb').value;if(!f||!(kb>0))return msg('kst','फोटो चुनें और KB भरें।',1);try{msg('kst','काम हो रहा है…');const r=await fit(await load(f),0,0,kb,'contain');$('kres').innerHTML='पहले: '+(f.size/1024).toFixed(1)+' KB'+card(r,'compressed.jpg','अब');msg('kst',r.ok?'तैयार!':'इतनी छोटी नहीं हो सकी, KB थोड़ा बढ़ाएँ।',!r.ok)}catch(e){msg('kst','फोटो नहीं खुली।',1)}};
+/* Form ready */
+$('fgo').onclick=async()=>{const a=$('mf').files[0],s=$('sf').files[0];if(!a&&!s)return msg('fst','फोटो या सिग्नेचर चुनें।',1);try{msg('fst','काम हो रहा है…');let h='';
+ if(a)h+=card(await fit(await load(a),+$('mw').value,+$('mh').value,+$('mk').value,$('fm').value),'form-photo.jpg','फोटो');
+ if(s)h+=card(await fit(await load(s),+$('sw').value,+$('sh').value,+$('sk').value,$('fm').value),'form-signature.jpg','सिग्नेचर');$('fres').innerHTML=h;msg('fst','तैयार!')}catch(e){msg('fst','फोटो नहीं खुली।',1)}};</script></body></html>

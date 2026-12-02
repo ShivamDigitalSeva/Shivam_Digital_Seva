@@ -1,4 +1,4 @@
-<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08204a"><title>Passport Photo Maker (A4 शीट) | Shivam Digital Seva</title><meta name="description" content="फोटो से पासपोर्ट साइज़ बनाएँ और एक A4 शीट पर कई कॉपी प्रिंट करें। Free और ब्राउज़र में।"><link rel="icon" type="image/jpeg" href="logo_optimized.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap"><style>*{box-sizing:border-box}
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08204a"><title>Passport Photo Maker - Background, Crop, A4 28/42 Photo | Shivam Digital Seva</title><meta name="description" content="फोटो से पासपोर्ट साइज़ बनाएँ और एक A4 शीट पर कई कॉपी प्रिंट करें। Free और ब्राउज़र में।"><link rel="icon" type="image/jpeg" href="logo_optimized.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap"><style>*{box-sizing:border-box}
 :root{--bg:#06152e;--panel:#0b2145;--line:#2365b2;--mute:#b8c8e4;--saf:#ff9d3d;--blue:#2585ff;--field:#071a39}
 body{margin:0;background:var(--bg);color:#fff;font:16px/1.6 "Noto Sans Devanagari",system-ui,Arial,sans-serif}
 header.top{text-align:center;padding:20px 14px;background:#071a35;border-bottom:2px solid #e6740d}
@@ -37,29 +37,78 @@ footer.bot a{color:#75b4ff}
 table.t{width:100%;border-collapse:collapse;font-size:14px}table.t th,table.t td{border:1px solid #2a5a9c;padding:5px}table.t input{padding:7px;min-width:56px}
 canvas,.out img{max-width:100%;height:auto}
 @media print{.res{margin:0;padding:15mm;font-size:13pt}}
+.sw{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.sw button{width:38px;height:38px;border-radius:50%;margin:0;padding:0;border:2px solid #4382c8}.sw button.on{outline:3px solid var(--saf)}
+.chk{display:flex;align-items:center;gap:6px;margin:10px 0 0}.rng{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
 </style></head><body>
 <header class="top noprint"><img class="logo" src="logo_optimized.jpg" alt="Shivam Digital Seva" onerror="this.style.display='none'"><h1>Shivam Digital <span>Seva</span></h1><p>Passport Photo Maker</p></header><main class="wrap"><a class="back noprint" href="index.html">← मुख्य वेबसाइट</a>
 <section class="panel"><h2>पासपोर्ट साइज़ फोटो शीट</h2>
 <label for="f">फोटो चुनें (चेहरा सामने से, साफ़ रोशनी में)</label><input id="f" type="file" accept="image/*">
-<div class="row"><div><label for="sz">फोटो साइज़</label><select id="sz"><option value="35,45">3.5×4.5 cm (सामान्य)</option><option value="51,51">2×2 inch (51×51 mm)</option><option value="25,35">2.5×3.5 cm</option></select></div>
-<div><label for="n">कितनी कॉपी</label><select id="n"><option>4</option><option selected>6</option><option>8</option><option>12</option></select></div></div>
-<label><input type="checkbox" id="bd" checked>हर फोटो के चारों ओर पतली रेखा (काटने के लिए)</label>
+<div class="row"><div><label for="sz">फोटो साइज़ (तैयार)</label><select id="sz"><option value="35,45">3.5×4.5 cm (सामान्य)</option><option value="51,51">2×2 inch (51×51 mm)</option><option value="25,35">2.5×3.5 cm</option><option value="">अपना साइज़</option></select></div>
+<div><label for="n">A4 पर कितनी फोटो</label><select id="n"><option>4</option><option>6</option><option selected>8</option><option>12</option><option>28</option><option>42</option><option value="999">A4 भर दें (ज़्यादा से ज़्यादा)</option></select></div>
+<div><label for="mw">चौड़ाई (mm)</label><input id="mw" type="number" inputmode="decimal" value="35"></div><div><label for="mh">ऊँचाई (mm)</label><input id="mh" type="number" inputmode="decimal" value="45"></div></div>
+<p class="hint">28 फोटो के लिए 3.5×4.5 cm और 42 फोटो के लिए 2.5×3.5 cm साइज़ चुनें। कम जगह में ज़्यादा फोटो लाने के लिए किनारे और गैप अपने-आप छोटे हो जाते हैं।</p>
+<h2 style="margin-top:18px;font-size:18px">✂️ क्रॉप</h2>
+<label for="zm">ज़ूम</label><input id="zm" type="range" min="100" max="300" value="100">
+<label for="ox">बाएँ ↔ दाएँ</label><input id="ox" type="range" min="-100" max="100" value="0">
+<label for="oy">ऊपर ↕ नीचे</label><input id="oy" type="range" min="-100" max="100" value="0">
+<h2 style="margin-top:18px;font-size:18px">🎨 बैकग्राउंड</h2>
+<label class="chk"><input type="checkbox" id="rb">बैकग्राउंड बदलें (सादे/एक रंग के बैकग्राउंड पर सबसे अच्छा)</label>
+<div class="sw" id="sw"></div>
+<label for="tol">बैकग्राउंड पकड़ने की ताकत</label><input id="tol" type="range" min="15" max="120" value="50">
+<h2 style="margin-top:18px;font-size:18px">☀️ लाइट और कलर</h2>
+<label for="br">ब्राइटनेस</label><input id="br" type="range" min="-50" max="50" value="0">
+<label for="ct">कॉन्ट्रास्ट</label><input id="ct" type="range" min="-50" max="50" value="0">
+<label for="sa">कलर</label><input id="sa" type="range" min="-100" max="100" value="0">
+<label class="chk"><input type="checkbox" id="bk">काला बॉर्डर (हर फोटो के अंदर)</label>
+<label class="chk"><input type="checkbox" id="bd" checked>काटने के लिए पतली रेखा</label>
 <button id="go">शीट बनाएँ</button><div class="st" id="st" aria-live="polite"></div>
 <div class="out" id="out" hidden><canvas id="cv"></canvas><button id="dl">⬇️ JPG डाउनलोड</button><button class="alt" id="pr">🖨️ प्रिंट</button></div>
-<p class="hint">प्रिंट में Paper A4 और Scale 100% रखें, तभी फोटो का असली साइज़ आएगा।</p></section><section class="panel info noprint"><h2>Passport Photo कैसे बनाएँ</h2><ol><li>अपनी फोटो चुनें और साइज़ तथा कॉपी की संख्या तय करें।</li><li>“शीट बनाएँ” दबाएँ।</li><li>JPG डाउनलोड करें या सीधे A4 पेपर पर प्रिंट करें, फिर रेखा पर काट लें।</li></ol><details><summary>कौन सी फोटो ठीक रहती है?</summary><p>चेहरा सीधा, साफ़ रोशनी और सादा पीछे का हिस्सा। फोटो जितनी साफ़ होगी, प्रिंट उतना अच्छा आएगा।</p></details><details><summary>क्या यह सरकारी पासपोर्ट के नियम पूरे करता है?</summary><p>यह सिर्फ़ फोटो का साइज़ और शीट बनाता है। पासपोर्ट या फॉर्म के असली नियम (साइज़, पीछे का रंग) संबंधित वेबसाइट पर ज़रूर देख लें।</p></details></section>
+<p class="hint">प्रिंट में Paper A4 और Scale 100% रखें, तभी फोटो का असली साइज़ आएगा। बैकग्राउंड हटाने का तरीका रंग पर आधारित है: अगर बाल या कपड़े का रंग बैकग्राउंड जैसा हो तो “पकड़ने की ताकत” घटाएँ।</p></section><section class="panel info noprint"><h2>Passport Photo कैसे बनाएँ</h2><ol><li>अपनी फोटो चुनें और साइज़ तथा कॉपी की संख्या तय करें।</li><li>“शीट बनाएँ” दबाएँ।</li><li>JPG डाउनलोड करें या सीधे A4 पेपर पर प्रिंट करें, फिर रेखा पर काट लें।</li></ol><details><summary>कौन सी फोटो ठीक रहती है?</summary><p>चेहरा सीधा, साफ़ रोशनी और सादा पीछे का हिस्सा। फोटो जितनी साफ़ होगी, प्रिंट उतना अच्छा आएगा।</p></details><details><summary>क्या यह सरकारी पासपोर्ट के नियम पूरे करता है?</summary><p>यह सिर्फ़ फोटो का साइज़ और शीट बनाता है। पासपोर्ट या फॉर्म के असली नियम (साइज़, पीछे का रंग) संबंधित वेबसाइट पर ज़रूर देख लें।</p></details></section>
 </main><footer class="bot noprint"><strong>Shivam Digital Seva</strong><br>आपकी सुविधा, हमारा प्रयास<br><a href="index.html">मुख्य वेबसाइट</a><br><nav style="margin-top:8px"><a href="about.html">हमारे बारे में</a> · <a href="contact.html">संपर्क</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="terms.html">Terms</a></nav></footer><script>
 const $=id=>document.getElementById(id);
 async function loadImg(f){for(const o of [undefined,{resizeWidth:2000,resizeQuality:'high'}]){try{return await createImageBitmap(f,o)}catch(e){}}
  return await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(Error('यह फोटो फॉर्मेट समर्थित नहीं'));i.src=URL.createObjectURL(f)})}
 const st=(m,e)=>{$('st').textContent=m;$('st').className='st'+(e?' err':'')};
-$('go').onclick=async()=>{
- const f=$('f').files[0];if(!f)return st('पहले फोटो चुनें।',1);
- try{const b=await loadImg(f),bw=b.naturalWidth||b.width,bh=b.naturalHeight||b.height,k=300/25.4,[mw,mh]=$('sz').value.split(',').map(Number),pw=Math.round(mw*k),ph=Math.round(mh*k),g=Math.round(3*k),m=Math.round(10*k),W=Math.round(210*k),H=Math.round(297*k);
-  const cols=Math.floor((W-2*m+g)/(pw+g)),rows=Math.floor((H-2*m+g)/(ph+g)),max=cols*rows,n=Math.min(+$('n').value,max);
-  const cv=$('cv');cv.width=W;cv.height=H;const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,H);
-  const s=Math.max(pw/bw,ph/bh),w=bw*s,h=bh*s;
-  for(let i=0;i<n;i++){const cx=m+(i%cols)*(pw+g),cy=m+Math.floor(i/cols)*(ph+g);x.save();x.beginPath();x.rect(cx,cy,pw,ph);x.clip();x.drawImage(b,cx+(pw-w)/2,cy+(ph-h)/2,w,h);x.restore();if($('bd').checked){x.strokeStyle='#999';x.lineWidth=2;x.strokeRect(cx,cy,pw,ph)}}
-  $('out').hidden=false;st(n<+$('n').value?'A4 पर सिर्फ़ '+n+' फोटो आ सकीं।':'तैयार! '+n+' फोटो की शीट बन गई।',n<+$('n').value)}
- catch(e){st('फोटो नहीं खुली ('+(e&&e.message||'अज्ञात')+')। JPG या PNG चुनें।',1)}};
+const COL=['#ffffff','#e8eef7','#b9d7e6','#1f8fd0','#3d5fc4','#f0e2c4'];let bgc=COL[0],IMG=null,tm;
+COL.forEach((c,i)=>{const b=document.createElement('button');b.style.background=c;b.title=c;b.setAttribute('aria-label','रंग '+c);if(!i)b.className='on';b.onclick=()=>{bgc=c;[...$('sw').children].forEach(x=>x.className='');b.className='on';$('rb').checked=true;again()};$('sw').appendChild(b)});
+function again(){clearTimeout(tm);if(IMG)tm=setTimeout(make,150)}
+$('sz').onchange=()=>{const v=$('sz').value;if(v){const[w,h]=v.split(',');$('mw').value=w;$('mh').value=h}again()};
+$('mw').oninput=$('mh').oninput=()=>{$('sz').value='';again()};
+['n','zm','ox','oy','tol','br','ct','sa','bk','bd','rb'].forEach(i=>$(i).oninput=$(i).onchange=again);
+$('f').onchange=async()=>{const f=$('f').files[0];if(!f)return;try{IMG=await loadImg(f);make()}catch(e){IMG=null;st('फोटो नहीं खुली ('+(e&&e.message||'अज्ञात')+')। JPG या PNG चुनें।',1)}};
+$('go').onclick=()=>{if(!IMG)return st('पहले फोटो चुनें।',1);make()};
+function hex(c){return[1,3,5].map(i=>parseInt(c.substr(i,2),16))}
+function single(pw,ph){
+ const b=IMG,bw=b.naturalWidth||b.width,bh=b.naturalHeight||b.height,c=document.createElement('canvas');c.width=pw;c.height=ph;const x=c.getContext('2d');
+ x.fillStyle='#fff';x.fillRect(0,0,pw,ph);
+ const s=Math.max(pw/bw,ph/bh)*($('zm').value/100),w=bw*s,h=bh*s,dx=$('ox').value/100*pw/2,dy=$('oy').value/100*ph/2;
+ const px=Math.min(0,Math.max(pw-w,(pw-w)/2+dx)),py=Math.min(0,Math.max(ph-h,(ph-h)/2+dy));
+ x.drawImage(b,px,py,w,h);
+ const d=x.getImageData(0,0,pw,ph),p=d.data,B=+$('br').value*2.55,C=+$('ct').value*2.55,f=(259*(C+255))/(255*(259-C)),S=1+$('sa').value/100;
+ if(B||C||S!==1)for(let i=0;i<p.length;i+=4){let r=p[i]+B,g=p[i+1]+B,bl=p[i+2]+B;r=f*(r-128)+128;g=f*(g-128)+128;bl=f*(bl-128)+128;const y=.3*r+.59*g+.11*bl;r=y+(r-y)*S;g=y+(g-y)*S;bl=y+(bl-y)*S;p[i]=r<0?0:r>255?255:r;p[i+1]=g<0?0:g>255?255:g;p[i+2]=bl<0?0:bl>255?255:bl}
+ if($('rb').checked){
+  const q=Math.max(4,Math.round(pw/40));let R=0,G=0,Bb=0,N=0;
+  [[0,0],[pw-q,0]].forEach(([sx,sy])=>{for(let yy=sy;yy<sy+q;yy++)for(let xx=sx;xx<sx+q;xx++){const i=(yy*pw+xx)*4;R+=p[i];G+=p[i+1];Bb+=p[i+2];N++}});R/=N;G/=N;Bb/=N;
+  const T=+$('tol').value,T2=T*T,m=new Uint8Array(pw*ph),stk=[];
+  const ok=i=>{const a=p[i*4]-R,b=p[i*4+1]-G,c=p[i*4+2]-Bb;return a*a+b*b+c*c<T2};
+  const push=(xx,yy)=>{const i=yy*pw+xx;if(!m[i]&&ok(i)){m[i]=1;stk.push(i)}};
+  for(let xx=0;xx<pw;xx++){push(xx,0);push(xx,ph-1)}for(let yy=0;yy<ph;yy++){push(0,yy);push(pw-1,yy)}
+  while(stk.length){const i=stk.pop(),xx=i%pw,yy=(i/pw)|0;if(xx>0)push(xx-1,yy);if(xx<pw-1)push(xx+1,yy);if(yy>0)push(xx,yy-1);if(yy<ph-1)push(xx,yy+1)}
+  const[nr,ng,nb]=hex(bgc);
+  for(let yy=0;yy<ph;yy++)for(let xx=0;xx<pw;xx++){let a=0,k=0;for(let j=-1;j<=1;j++)for(let l=-1;l<=1;l++){const X=xx+l,Y=yy+j;if(X>=0&&Y>=0&&X<pw&&Y<ph){a+=m[Y*pw+X];k++}}a/=k;if(a>0){const i=(yy*pw+xx)*4;p[i]=p[i]*(1-a)+nr*a;p[i+1]=p[i+1]*(1-a)+ng*a;p[i+2]=p[i+2]*(1-a)+nb*a}}
+ }
+ x.putImageData(d,0,0);
+ if($('bk').checked){const t=Math.max(4,Math.round(pw/70));x.strokeStyle='#000';x.lineWidth=t;x.strokeRect(t/2,t/2,pw-t,ph-t)}
+ return c}
+function make(){
+ try{
+  const k=300/25.4,mw=+$('mw').value,mh=+$('mh').value;if(!(mw>=10&&mh>=10))return st('चौड़ाई और ऊँचाई mm में सही भरें।',1);
+  const want=+$('n').value,tight=want>12,pw=Math.round(mw*k),ph=Math.round(mh*k),g=Math.round((tight?1:3)*k),m=Math.round((tight?5:10)*k),W=Math.round(210*k),H=Math.round(297*k);
+  const cols=Math.floor((W-2*m+g)/(pw+g)),rows=Math.floor((H-2*m+g)/(ph+g)),max=cols*rows;if(max<1)return st('यह साइज़ A4 पर नहीं आता।',1);
+  const n=Math.min(want,max),one=single(pw,ph),cv=$('cv');cv.width=W;cv.height=H;const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,H);
+  for(let i=0;i<n;i++){const cx=m+(i%cols)*(pw+g),cy=m+Math.floor(i/cols)*(ph+g);x.drawImage(one,cx,cy);if($('bd').checked){x.strokeStyle='#999';x.lineWidth=2;x.strokeRect(cx,cy,pw,ph)}}
+  $('out').hidden=false;st(n<want&&want!==999?'इस साइज़ में A4 पर सिर्फ़ '+n+' फोटो आ सकीं।':'तैयार! '+n+' फोटो की शीट बन गई।',n<want&&want!==999)
+ }catch(e){st('कुछ गड़बड़ हुई ('+(e&&e.message||'अज्ञात')+')।',1)}}
 $('dl').onclick=()=>{const a=document.createElement('a');a.href=$('cv').toDataURL('image/jpeg',.95);a.download='passport-photos-a4.jpg';a.click()};
-$('pr').onclick=()=>{const u=$('cv').toDataURL('image/jpeg',.95),fr=document.createElement('iframe');fr.style.cssText='position:fixed;width:0;height:0;border:0';document.body.appendChild(fr);const d=fr.contentDocument;d.open();d.write('<style>@page{size:A4;margin:0}body{margin:0}img{width:210mm;height:297mm;display:block}</style><img src="'+u+'">');d.close();setTimeout(()=>{fr.contentWindow.print();setTimeout(()=>fr.remove(),60000)},400)};</script></body></html>
+$('pr').onclick=()=>{const u=$('cv').toDataURL('image/jpeg',.95),fr=document.createElement('iframe');fr.style.cssText='position:fixed;width:0;height:0;border:0';document.body.appendChild(fr);const d=fr.contentDocument;d.open();d.write('<style>@page{size:A4;margin:0}body{margin:0}img{width:210mm;height:297mm;display:block}</style><img src="'+u+'">');d.close();setTimeout(()=>{fr.contentWindow.print();setTimeout(()=>fr.remove(),60000)},400)};
+</script></body></html>

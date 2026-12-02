@@ -1,0 +1,61 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08204a"><title>Customer Jobs Tracker - ग्राहक काम की लिस्ट | Shivam Digital Seva</title><link rel="icon" type="image/jpeg" href="logo_optimized.jpg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap"><style>*{box-sizing:border-box}
+:root{--bg:#06152e;--panel:#0b2145;--line:#2365b2;--mute:#b8c8e4;--saf:#ff9d3d;--blue:#2585ff;--field:#071a39}
+body{margin:0;background:var(--bg);color:#fff;font:16px/1.6 "Noto Sans Devanagari",system-ui,Arial,sans-serif}
+header.top{text-align:center;padding:20px 14px;background:#071a35;border-bottom:2px solid #e6740d}
+.logo{width:64px;height:64px;border-radius:50%;background:#fff;padding:3px;object-fit:contain}
+header.top h1{font:bold 26px Georgia,serif;margin:6px 0 0}
+header.top h1 span{color:var(--blue)}
+header.top p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.wrap{max-width:1000px;margin:auto;padding:16px 14px 40px}
+.back{display:inline-block;background:#172b4c;border:1px solid #2c5e9e;padding:9px 14px;border-radius:10px;color:#fff;text-decoration:none;margin-bottom:14px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+.panel h2{margin:0 0 6px;font-size:20px}
+label{display:block;margin:12px 0 4px;font-size:14px;color:#dbe6f7}
+input,select,textarea{width:100%;padding:11px;border:1px solid #4382c8;border-radius:8px;background:var(--field);color:#fff;font:inherit}
+textarea{min-height:76px;resize:vertical}
+input[type=color]{padding:3px;height:42px}
+input[type=range]{padding:0;accent-color:var(--saf)}
+input[type=checkbox]{width:auto;margin-right:6px}
+:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+button,.btn{display:inline-block;border:0;border-radius:10px;background:var(--saf);color:#17243b;padding:11px 16px;font:inherit;font-weight:bold;margin:12px 8px 0 0;cursor:pointer;text-decoration:none}
+button.alt,.btn.alt{background:#172b4c;color:#fff;border:1px solid #2c5e9e}
+button:disabled{opacity:.5;cursor:not-allowed}
+.hint{font-size:13px;color:var(--mute);margin:8px 0 0}
+.info h2{font-size:19px}.info ol{padding-left:22px;margin:6px 0}.info li{margin:4px 0}
+details{border-top:1px solid #1d4a86;padding:9px 0}summary{cursor:pointer;font-weight:bold}
+details p{margin:6px 0 0;color:var(--mute)}
+footer.bot{text-align:center;background:#040b18;border-top:1px solid #243c72;padding:20px 12px;color:#cbd7ec;font-size:14px}
+footer.bot a{color:#75b4ff}
+@media(max-width:650px){.row{grid-template-columns:1fr}}
+@media print{.noprint{display:none!important}body{background:#fff}.wrap{padding:0;max-width:none}}
+.out{background:#071a39;border:1px solid #234f8c;border-radius:10px;padding:14px;margin-top:14px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 14px}.kv span:nth-child(even){font-weight:bold;color:var(--saf);text-align:right}
+.big{font-size:26px;font-weight:bold;color:var(--saf);margin:0}
+.st{font-size:13px;min-height:20px;margin-top:8px;color:#b8d7ff}.st.err{color:#ffb1a6}
+.res{background:#fff;color:#111;border-radius:8px;padding:16px;margin-top:14px;font-size:15px}
+table.t{width:100%;border-collapse:collapse;font-size:14px}table.t th,table.t td{border:1px solid #2a5a9c;padding:5px}table.t input{padding:7px;min-width:56px}
+canvas,.out img{max-width:100%;height:auto}
+@media print{.res{margin:0;padding:15mm;font-size:13pt}}
+.sw{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.sw button{width:38px;height:38px;border-radius:50%;margin:0;padding:0;border:2px solid #4382c8}.sw button.on{outline:3px solid var(--saf)}
+.chk{display:flex;align-items:center;gap:6px;margin:10px 0 0}.rng{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+</style><style>.job{display:flex;gap:10px;align-items:center;background:#071a39;border:1px solid #234f8c;border-radius:12px;padding:10px;margin-top:10px}.job img,.job .av{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#17345f;flex:none}.job .in{flex:1;min-width:0}.job b,.job small{display:block;overflow:hidden;text-overflow:ellipsis}.job small{color:var(--mute)}.pill{border:0;border-radius:99px;padding:7px 12px;margin:0;font-size:13px}.s0{background:#c9d3e6}.s1{background:#ff8a5c}.s2{background:#3fe0b0}.pg{display:flex;gap:8px;flex-wrap:wrap}.pg img{height:90px;border:2px solid #4382c8;border-radius:6px}</style></head><body><header class="top noprint"><img class="logo" src="logo_optimized.jpg" alt="Shivam Digital Seva" onerror="this.style.display='none'"><h1>Shivam Digital <span>Seva</span></h1><p>Customer Jobs — काम का हिसाब</p></header><main class="wrap"><a class="back noprint" href="index.html">← मुख्य वेबसाइट</a><section class="panel"><h2>👥 कस्टमर जॉब्स</h2>
+<div class="row"><div><label for="nm">ग्राहक का नाम</label><input id="nm"></div><div><label for="mb">मोबाइल</label><input id="mb" inputmode="tel"></div>
+<div><label for="wk">काम</label><select id="wk"><option>पासपोर्ट फोटो</option><option>PVC कार्ड प्रिंट</option><option>फॉर्म भरना</option><option>PDF / स्कैन</option><option>अन्य</option></select></div><div><label for="am">रकम (₹)</label><input id="am" inputmode="numeric"></div></div>
+<label for="ph">ग्राहक की फोटो (वैकल्पिक)</label><input id="ph" type="file" accept="image/*">
+<button id="add">➕ जॉब जोड़ें</button><div class="st" id="st" aria-live="polite"></div></section>
+<section class="panel"><input id="q" placeholder="नाम या मोबाइल से खोजें"><div class="kv" style="margin-top:10px"><span>बाकी (Pending/Printing) रकम</span><span id="due">₹0</span></div><div id="list"></div>
+<p class="hint">यह डेटा सिर्फ़ इसी फोन/ब्राउज़र में सेव रहता है। ब्राउज़र डेटा साफ़ करने या दूसरे फोन पर खोलने पर नहीं दिखेगा।</p></section></main><footer class="bot noprint"><strong>Shivam Digital Seva</strong><br>आपकी सुविधा, हमारा प्रयास<br><a href="index.html">मुख्य वेबसाइट</a><br><nav style="margin-top:8px"><a href="about.html">हमारे बारे में</a> · <a href="contact.html">संपर्क</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="terms.html">Terms</a></nav></footer><script>const $=i=>document.getElementById(i),KEY='sds_jobs',N=['Pending','Printing','Done'];let J=[];
+try{J=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(J))}catch(e){$('st').textContent='सेव नहीं हो सका (स्टोरेज भरा है)।'}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function thumb(f){return new Promise(ok=>{if(!f)return ok('');const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=c.height=96;const x=c.getContext('2d'),s=Math.max(96/i.width,96/i.height);x.drawImage(i,(96-i.width*s)/2,(96-i.height*s)/2,i.width*s,i.height*s);ok(c.toDataURL('image/jpeg',.7))};i.onerror=()=>ok('');i.src=URL.createObjectURL(f)})}
+$('add').onclick=async()=>{const n=$('nm').value.trim();if(!n){$('st').textContent='ग्राहक का नाम लिखें।';return}
+ J.unshift({id:Date.now(),n,m:$('mb').value.trim(),w:$('wk').value,a:+$('am').value||0,s:0,p:await thumb($('ph').files[0]),d:new Date().toLocaleDateString('hi-IN')});
+ save();['nm','mb','am','ph'].forEach(i=>$(i).value='');$('st').textContent='जॉब जुड़ गया।';draw()};
+function draw(){const q=$('q').value.toLowerCase();let due=0;J.forEach(j=>{if(j.s<2)due+=j.a});$('due').textContent='₹'+due;
+ $('list').innerHTML=J.filter(j=>(j.n+j.m).toLowerCase().includes(q)).map(j=>{const wa=j.m?'<a class="btn alt pill" style="text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/91'+j.m.replace(/\D/g,'').slice(-10)+'?text='+encodeURIComponent('नमस्ते '+j.n+', आपका '+j.w+' काम '+N[j.s]+' है। - Shivam Digital Seva')+'">💬</a>':'';
+ return '<div class="job">'+(j.p?'<img src="'+j.p+'" alt="">':'<div class="av"></div>')+'<div class="in"><b>'+esc(j.n)+'</b><small>'+esc(j.w)+' · ₹'+j.a+' · '+j.d+'</small></div>'+wa+'<button class="pill s'+j.s+'" onclick="nx('+j.id+')">'+N[j.s]+'</button><button class="pill alt" aria-label="हटाएँ" onclick="rm('+j.id+')">🗑️</button></div>'}).join('')||'<p class="hint">अभी कोई जॉब नहीं है।</p>'}
+window.nx=id=>{const j=J.find(x=>x.id===id);j.s=(j.s+1)%3;save();draw()};
+window.rm=id=>{if(confirm('यह जॉब हटाएँ?')){J=J.filter(x=>x.id!==id);save();draw()}};
+$('q').oninput=draw;draw();</script></body></html>
